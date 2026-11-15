@@ -106,24 +106,24 @@ export const projects: Project[] = [
     image: jimmys,
     accent: "#ff5a2c",
   },
-  {
-    slug: "pinkpop",
-    name: "PinkPop",
-    category: "Retail · Beauty storefront",
-    summary:
-      "Storefront for a premium cosmetics retailer in México. An editorial, typography-led design that puts a curated collection first, with quiet motion throughout.",
-    highlights: [
-      "Editorial layout built around the catalog",
-      "Scroll and hover motion with Framer Motion",
-      "Lean build: Next.js, React and Tailwind only",
-    ],
-    tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Framer Motion"],
-    live: "https://www.pinkpop.com.mx/",
-    liveLabel: "pinkpop.com.mx",
-    repo: "https://github.com/Diegoweh/pink-pop",
-    image: pinkpop,
-    accent: "#e08fb4",
-  },
+  // {
+  //   slug: "pinkpop",
+  //   name: "PinkPop",
+  //   category: "Retail · Beauty storefront",
+  //   summary:
+  //     "Storefront for a premium cosmetics retailer in México. An editorial, typography-led design that puts a curated collection first, with quiet motion throughout.",
+  //   highlights: [
+  //     "Editorial layout built around the catalog",
+  //     "Scroll and hover motion with Framer Motion",
+  //     "Lean build: Next.js, React and Tailwind only",
+  //   ],
+  //   tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Framer Motion"],
+  //   live: "https://www.pinkpop.com.mx/",
+  //   liveLabel: "pinkpop.com.mx",
+  //   repo: "https://github.com/Diegoweh/pink-pop",
+  //   image: pinkpop,
+  //   accent: "#e08fb4",
+  // },
   
 ];
 
