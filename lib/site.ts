@@ -2,6 +2,7 @@ import type { StaticImageData } from "next/image";
 
 import bellaterra from "@/assets/projects/bellaterra.jpg";
 import jimmys from "@/assets/projects/jimmys.jpg";
+import krediauto from "@/assets/projects/krediauto.jpg";
 import mazatlanPulse from "@/assets/projects/mazatlan-pulse.jpg";
 import pinkpop from "@/assets/projects/pinkpop.jpg";
 
@@ -53,6 +54,23 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    slug: "krediauto",
+    name: "Kredi Auto",
+    category: "Full-stack · Dealership platform",
+    summary:
+      "Pre-owned car dealership site plus the back office that runs it: a filterable public inventory, sell-your-car and contact flows, and a role-based admin panel for sales, billing, credit applications and per-unit finances.",
+    highlights: [
+      "Role-based admin on Supabase Auth: admin, sales, billing, credit",
+      "Per-unit finances, commission rules and weekly/monthly Excel reports",
+      "Private document storage with signed uploads and access checks",
+    ],
+    tags: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS", "Zod", "ExcelJS"],
+    live: "https://www.krediauto.com/",
+    liveLabel: "krediauto.com",
+    image: krediauto,
+    accent: "#258cba",
+  },
   {
     slug: "mazatlan-pulse",
     name: "Mazatlán Pulse",
@@ -128,7 +146,7 @@ export const projects: Project[] = [
 ];
 
 export const aboutText =
-  "I'm Diego, a full-stack developer based in Mazatlán, México. I build web products end to end — interface, API, database and deployment — and I care about the parts people actually feel: speed, clarity and detail. My recent work includes restaurant and retail sites that take real orders, and a city guide backed by Postgres with an AI-assisted content pipeline.";
+  "I'm Diego, a full-stack developer based in Mazatlán, México. I build web products end to end — interface, API, database and deployment — and I care about the parts people actually feel: speed, clarity and detail. My recent work includes a car dealership platform with a role-based back office for sales, billing, credit and finances, restaurant and retail sites that take real orders, and a city guide backed by Postgres with an AI-assisted content pipeline.";
 
 export const capabilities = [
   {
@@ -137,7 +155,7 @@ export const capabilities = [
   },
   {
     title: "Backend & data",
-    body: "PostgreSQL schemas, row-level security, server actions and APIs — plus Python for scripts, automation and data work.",
+    body: "PostgreSQL schemas, row-level security, auth and roles, server actions and APIs, admin dashboards and reporting — plus Python for scripts and automation.",
   },
   {
     title: "E-commerce & launch",
